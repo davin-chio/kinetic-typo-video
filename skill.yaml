@@ -1,0 +1,5 @@
+name: "kinetic_typo_video"
+title: "Kinetic Typography 3D Lyric Video"
+description: "Create a vertical true-3D kinetic typography lyric video (Three.js/WebGL headless): one giant extruded 3D word at a time popping exactly on each sung word inside a curved graph-paper grid room with a portal ring, floating 3D props, mixed fonts per word, fast camera cuts/orbits, light-dark room flips, a curved lyric ribbon scene, flying pill labels, an equalizer/BPM HUD accent, and a shape-explosion ending. Palette is configurable per project (pink reference default, neon, redblue, blackgold, mintcream, or custom hex roles)."
+category: "Media and creativity"
+include_in_prompt: true
